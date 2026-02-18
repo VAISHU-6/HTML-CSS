@@ -1,0 +1,55 @@
+body{
+    background:url("/images/pexels-pixabay-531880.jpg");
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+.registrationform{
+    width:500px;
+    background-color:rgb(13, 149, 149,.5);
+    margin:110px auto;
+    padding:10px 10px 30px;
+    color:aquamarine;
+    font-size:20px;
+    border-radius: 10px;
+}
+.registrationform h2{
+    text-align:center;
+    color:rgb(217, 229, 231);
+}
+.registrationform .textlabel{
+    display:block
+    ;
+}
+.input input{
+    width:100%;
+    font-size:1.2em;
+    border:2px solid #0594a1;
+    box-shadow: 2px;
+    border-radius:8px;
+    padding:10px 10px;
+    box-sizing: border-box;
+    margin:5px 0px 15px;
+}
+input:focus{
+    background-color:#caedf0;
+}
+.butt{
+    text-align: center;
+}
+button{
+    background-color:#caedf0;
+    font-size: 20px;
+    margin-top: 20px;
+    padding:8px;
+    border-radius:8px;
+    border:2px solid #0594a1;
+    box-shadow: 2px;
+}
+.radio{
+    display: inline;
+}
+.radio input{
+    accent-color: rgb(42, 252, 214);
+    transform: scale(1.5);
+    -ms-transform:scale(1.5);
+    -webkit-transform: scale(1.5);
+}

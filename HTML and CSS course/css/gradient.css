@@ -1,0 +1,18 @@
+.box{
+    width:500px;
+    height:500px;
+    background:linear-gradient( blue,yellow,green);
+    margin:auto;
+}
+.circle{
+    width:500px;
+    height:300px;
+    background:radial-gradient( blue,yellow,green);
+    margin:auto;
+}
+.box{
+    width:500px;
+    height:500px;
+    background:linear-gradient(blue 0% ,blue 30% , green 30%,green 60%,yellow 60%,yellow 100%);
+    margin:auto;
+}/*solid gradient effect*/

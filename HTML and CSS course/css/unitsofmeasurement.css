@@ -1,0 +1,13 @@
+html{
+    font-size: 20px;
+}
+.box{
+    font-size: 1.5em;/*relative size to current size...1.5 times of html size*/
+}
+.para1{
+    font-size: 2em;
+}
+.para2{
+    font-size: 2rem;/*relative size from root...highly preferable*/
+}
+

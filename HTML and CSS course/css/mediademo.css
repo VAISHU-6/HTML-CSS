@@ -1,0 +1,19 @@
+.para1{
+    background-color: aqua;
+}
+.para2{
+    background-color: bisque;
+}
+.para3{
+    background-color: antiquewhite;
+}
+@media (min-width:801px){
+    .container p{
+        width:30%;
+        padding:10px;
+        float:left;
+    }
+}/*we know that css gives priority to last rule...so give media query at last to get correct responsiveness*/
+.container p{
+    width:100%;
+}/*last rule will be applicable*/

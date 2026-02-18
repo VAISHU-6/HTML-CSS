@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action = "signupresult.html" method="GET" enctype="multipart/form-data">
+        <div>
+            <label for ="user name">name</label><!--the particular input is linked with this label-->
+            <input type = "text"name="user name" id ="user name" placeholder="User name" value ="Raj"size ="9"required>
+        </div>
+        <div>
+            <label>password
+            <input type = "password"name ="password" placeholder="password"size ="5"maxlength="10"minlength="5"required>
+            </label>
+        </div>
+        <div>
+            <label for="yearofbirth">Year Of Birth</label>
+            <input type ="number"name = "yearofbirth" id="yearofbirth"maxlength="4" min="2000"step="10">
+        </div>
+        <div>
+            <label>Email<input type ="email"><!--email automattically checks the @ symbol in input field-->
+            </label>
+        </div>
+        <div>
+            <label for = "email">Email<input type ="url"name ="email" id="email"><!--email automattically checks the @ symbol in input field-->
+            </label>
+        </div>
+        <div>
+            <label for = "email">Email<input type ="tel"name ="email" id="email"><!--email automattically checks the @ symbol in input field-->
+            </label>
+        </div>
+        <div>
+            <label for = "email">Email<input type ="color"name ="email" id="email"><!--email automattically checks the @ symbol in input field-->
+            </label>
+        </div>
+        <div>
+            <input type="hidden" name="hidden" id="hidden"value="123"><!--it mostly used in when we are using javascript it does not shows to th euser,it uses when some nfo are need to take from frontend to server hiddenly-->
+        </div>
+        <div>
+            <label for ="dateofbirth">Date of Birth</label>
+            <input type ="date" name ="dateofbirth" id="dateofbirth"min="2003-10-10">
+        </div>
+        <div>
+            <label for="">About</label>
+            <textarea name ="about" id =""cols="10"rows="10"></textarea>
+        </div>
+        <div>
+            <input type ="checkbox"name="SMS alert"id="SMS Alert">
+            <label for ="SMS Alert">SMS Alert</label>
+        </div>
+        <div>
+            <input type="checkbox"name="email alert"id="email alert">
+            <label for ="email Alert">Email Alert</label>
+        </div>
+        <div>
+            <input type="radio"name="Gender"id="Male"value="Male">
+            <label for="Male">Male</label>
+        </div>
+        <div>
+            <input type="radio"name="Gender"id="Female"value="Female">
+            <label for="Female">Female</label>
+        </div>
+        <select name="state" id="state"multiple>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="AP">AP</option>
+            <option value="Kerala">Kerala</option>
+        </select>
+        <br>
+        <select name="state" id="state">
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="AP">AP</option>
+            <option value="Kerala">Kerala</option>
+        </select><br>
+        <div>
+            <label for ="file">Resume</label>
+            <input type="file" name="file" id="file">
+        </div><!--if we are this type of forms means..it is better to give enctype="multipart"in top-->
+
+
+
+
+        <button type="submit">Sign up</button>
+        <button type ="reset">Reset</button>
+    </form>
+</body>
+</html>
+<!--http://127.0.0.1:5500/signupresult.html?user+name=gcf&password=ht(this is called query string)-->
